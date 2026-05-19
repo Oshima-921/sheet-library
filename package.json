@@ -38,7 +38,7 @@
     "@typescript-eslint/parser": "^5.48.0",
     "babel-jest": "^29.3.1",
     "babel-loader": "^9.1.0",
-    "eslint": "^8.31.0",
+    "eslint": "^10.4.0",
     "eslint-config-airbnb": "^19.0.4",
     "eslint-config-prettier": "^8.5.0",
     "eslint-plugin-import": "^2.26.0",
@@ -75,7 +75,7 @@
   },
   "resolutions": {
     "react": "^18.2.0",
-    "eslint": "^8.31.0"
+    "eslint": "^10.4.0"
   },
   "peerDependencies": {
     "react": ">= 18.2.0"
